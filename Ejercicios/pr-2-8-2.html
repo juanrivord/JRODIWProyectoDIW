@@ -3,112 +3,66 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <title>2-8-2</title>
     <style>
       * {
         box-sizing: border-box;
+        font-family: sans-serif;
+        font-size: 1.2rem;
+        font-weight: bold;
       }
-      body {
-        background: #808080;
-        width: 100vw;
-        height: 100vh;
+
+      body{margin: 0;}
+
+      .container{
+        width: 100vw;height: 100vh;
         display: flex;
+        flex-flow: row wrap;
         justify-content: center;
+        text-align: center;
       }
-      .container {
-        width: 100%;
-        height: 100%;
-        display: flex;
-        flex-flow: column;
-        min-width: 650px;
-        gap: 8px;
-      }
-      header {
-        flex: 1.5;
-        background: #acfb94;
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        padding: 0px 10px;
 
-        & img {
-          display: block;
-          max-width: 100%;
-          width: 150px;
-          height: 150px;
-          object-fit: cover;
-          border-radius: 6px;
-        }
-        & input {
-          width: 175px;
-          height: 48px;
-        }
-        & .caja {
-          width: 150px;
-          height: 150px;
-          background: #5db8b7;
-          border-radius: 6px;
-        }
+      header{
+        flex:100%;
+        background: #AAB9C8;
+        height: 10%;
       }
-      main {
-        flex: 7.5;
-        display: flex;
-        gap: 8px;
-        & nav {
-          flex: 2;
-          background: #ee7f52;
-        }
-        article {
-          display: flex;
-          flex: 6;
-          background: #ca1340;
-          padding: 10px;
-          justify-content: space-between;
 
-          & div {
-            width: 64px;
-            height: 64px;
-            border-radius: 50%;
-            background: black;
-
-            &:nth-child(2) {
-              align-self: center;
-            }
-
-            &:nth-child(3) {
-              align-self: flex-end;
-            }
-          }
-        }
-        aside {
-          flex: 2;
-          background: #f6d700;
-        }
+      nav{
+        flex:100%;
+        background: #B9B90F;
+        height: 5%;
       }
-      footer {
-        flex: 1;
-        background: #d5a0de;
+
+      main{
+        flex:100%;
+        background: #AAFFFF;
+        height: 70%;
       }
+
+      aside{
+        flex:100%;
+        background: #DCB487;
+        height: 10%;
+      }
+
+      footer{
+        flex:100%;
+        background: #FA7D6E;
+        height: 5%;
+      }
+      
     </style>
   </head>
   <body>
     <div class="container">
-      <header>
-        <img src="https://picsum.photos/id/200/100/100" alt="" />
-        <input type="search" name="" id="" placeholder="Search" />
-        <img src="https://picsum.photos/id/201/100/100" alt="" />
-        <div class="caja">header</div>
-      </header>
-      <main>
-        <nav>nav</nav>
-        <article>
-          <div></div>
-          <div></div>
-          <div></div>
-        </article>
-        <aside>aside</aside>
-      </main>
-      <footer>footer</footer>
+
+        <header>Encabezado</header>
+        <nav>Menu</nav>
+        <main>Contenido principal</main>
+        <aside>Barra lateral de publicidad</aside>
+        <footer>Pie de página</footer>
+
     </div>
   </body>
 </html>
