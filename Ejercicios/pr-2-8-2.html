@@ -38,7 +38,7 @@
       }
 
       main{
-        flex:100%;
+        flex:0 1 100%;
         background: #AAFFFF;
         height: 70%;
       }
@@ -53,6 +53,39 @@
         flex:100%;
         background: #FA7D6E;
         height: 5%;
+      }
+
+      /*Entre 640px y 1024px*/
+      @media(min-width:640px) and (max-width:1023px){
+
+          aside{
+            flex:0 1 20%;
+            height: 80%;
+          }
+
+          main{
+            flex:0 1 80%;
+            height: 80%;
+          }
+      }
+
+      /*Igual o Mas de 1024px*/
+      @media(min-width:1024px){
+
+          nav{
+            flex:0 1 20%;
+            height: 85%;
+          }
+
+          aside{
+            flex:0 1 20%;
+            height: 85%;
+          }
+
+          main{
+            flex:0 1 60%;
+            height: 85%;
+          }
       }
       
     </style>
