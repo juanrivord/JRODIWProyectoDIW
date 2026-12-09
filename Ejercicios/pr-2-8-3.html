@@ -56,6 +56,7 @@
         & .box{
           width: 160px;height: 160px;
           display: flex;
+          flex-flow: wrap;
           background-color: #FF0000;
           border-radius: 5px;
           padding: 5px;
@@ -93,9 +94,22 @@
 
           &.box4{
             justify-content: space-between;
-
+            align-content: space-between;
+            gap: 32px;
             
           }/*BOX.BOX4*/
+
+          &.box5{
+            justify-content: space-between;
+            align-content: space-between;
+            column-gap: 30px;
+
+             & div:nth-child(2){
+              position: relative;
+              top: 65px;
+            } 
+            
+          }/*BOX.BOX5*/
 
         } /*BOX*/
 
