@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>2-8-5</title>
+    <style>
+      * {
+        box-sizing: border-box;
+        font-family: sans-serif;
+        margin: 0;
+      }
+
+      .container {
+        width: 100vw;
+        height: 100vh;
+      }
+
+      nav{
+        width: 100%;height: 64px;
+        background-color: #5D5B87;
+        display: flex;
+        padding: 5px;
+
+        & a{
+          display: flex;
+          flex: 1;
+          justify-content: center;
+          align-items: center;
+          text-decoration: none;
+          color: white;
+          font-weight: 900;
+          font-size: 1.2rem;
+            &:hover{
+              background: #98CEEB;
+            }
+            /* &:nth-child(1){
+              &:hover{
+                background: #5D5B87;
+              }
+            } */
+        } /* a */
+
+      }/* nav */
+
+      @media(min-width:769px){
+          nav{
+            justify-content: flex-end;
+            & a:nth-child(1){
+              flex: 5;
+              justify-content: start;
+            } /* a */
+          }/* nav */
+        }/* media */
+
+
+      @media (min-width:577px) and (max-width:768px){
+        nav{
+          & a:nth-child(1){
+              display: none;
+            } /* a */
+        }/* nav */
+      }/* media */
+
+      @media (max-width:576px){
+        nav{
+          height: 320px;
+          flex-flow: column;
+          padding: 0;
+
+          & a{
+            border-bottom: 1px solid #8988A7;
+            &:nth-child(1){
+              order: 5;
+            }
+          }
+        }
+      }/* media */
+
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <nav>
+        <a href="#">&#9883</a>
+        <a href="#">Home</a>
+        <a href="#">Products</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+      </nav>
+    </div>
+    <!-- Container -->
+  </body>
+</html>
