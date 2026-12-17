@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>2-8-6</title>
+    <style>
+      * {
+        box-sizing: border-box;
+        font-family: sans-serif;
+        margin: 0;
+      }
+
+      .wrapper {
+        width: 100%;height: 100%;
+      }
+
+      h2{
+        text-align: center;
+        margin: 10px;
+        border-bottom: 5px ridge grey;
+      }
+
+      article{
+        display: flex;
+        align-items: center;justify-content: center;
+        border: 1px solid black;
+        font-size: 0.8rem;
+      }
+
+      .table1{
+        margin: 20px;
+        display: flex;
+        flex-flow: wrap;
+        border: 0.5px solid black;
+      }
+
+      .table1 article{
+        flex: 0 1 25%;
+        background: grey;
+        padding: 6px;
+
+        &:nth-child(-n + 4){
+          background: #770281;
+        }
+
+        &:nth-child(n+5):nth-child(odd){
+          background: #76FFFE;
+        }
+
+        &:nth-child(n+6):nth-child(even){
+          background: #CCB884;
+        }
+      }
+
+      .table2{
+        margin: 20px;
+        display: flex;
+        flex-flow: wrap;
+        border: 0.5px solid black;
+      }
+
+      .table2 article{ /*General*/
+        flex: 0 1 25%;
+        background: #ABCD00;
+        padding: 6px;
+
+        /*Del 5 al 7*/
+        &:nth-child(n+5):nth-child(-n+7){
+          background: #CAB480;
+          &:nth-child(6){
+            flex: 50%;
+          }
+        }
+
+        /*Del 8 al 12*/
+        &:nth-child(n+8):nth-child(-n+12){
+          background: #76FFFE;
+          flex-flow: nowrap;
+          &:nth-child(n+9):nth-child(-n+11){
+            flex: 16.66666666666666%;
+          }
+        }
+
+        /*Del 13 al 20*/
+        &:nth-child(n+13):nth-child(-n+20){
+          flex: 5%;
+          background: #C46920;
+
+          &:nth-child(18){
+            flex: 50%;
+          }
+
+          &:nth-child(n+19){
+            flex: 12.5%;
+          }
+        }
+
+        /*Dek 21 al ultimo (28)*/
+        &:nth-child(n+21){
+          flex: 5%;
+          background: #C02DDC;
+
+          &:nth-child(25){
+            flex: 10%;
+          }
+
+          &:nth-child(26){
+            flex: 35%;
+          }
+
+          &:nth-child(n+27){
+            flex: 15%;
+          }
+        }
+        
+      }
+
+    </style>
+  </head>
+  <body>
+    <div class="wrapper">
+
+      <h2>Tabla 1</h2>
+      <div class="table1">
+        <article>1</article>
+        <article>2</article>
+        <article>3</article>
+        <article>4</article>
+        <article>5</article>
+        <article>6</article>
+        <article>7</article>
+        <article>8</article>
+        <article>9</article>
+        <article>10</article>
+        <article>11</article>
+        <article>12</article>
+        <article>13</article>
+        <article>14</article>
+        <article>15</article>
+        <article>16</article>
+      </div>
+
+      <h2>Tabla 2</h2>
+      <div class="table2">
+        <article>1</article>
+        <article>2</article>
+        <article>3</article>
+        <article>4</article>
+        <article>5</article>
+        <article>6</article>
+        <article>7</article>
+        <article>8</article>
+        <article>9</article>
+        <article>10</article>
+        <article>11</article>
+        <article>12</article>
+        <article>13</article>
+        <article>14</article>
+        <article>15</article>
+        <article>16</article>
+        <article>17</article>
+        <article>18</article>
+        <article>19</article>
+        <article>20</article>
+        <article>21</article>
+        <article>22</article>
+        <article>23</article>
+        <article>24</article>
+        <article>25</article>
+        <article>26</article>
+        <article>27</article>
+        <article>28</article>
+      </div>
+      
+    </div><!-- wrapper -->
+  </body>
+</html>
