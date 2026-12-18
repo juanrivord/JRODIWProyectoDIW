@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>2-8-7a</title>
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+      }
+
+      img{
+        max-width: 100%;
+        display: block;
+      }
+
+      .carousel{
+        width: 100vw;height: 50vh;
+        background: #FAE1C3;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .fotos{
+        position: relative;
+        width: 600px;height: 400px;
+        outline: 2px solid #ea8276;
+        display: flex;
+        overflow: hidden;
+
+          a{
+            position: absolute;
+            display: block;
+            width: 8%;height: 10%;
+            background: #F5BEC8;
+            border-radius: 50%;
+            z-index: 10;
+            bottom:25px;
+            border: 1px solid black;
+            transition: translate 1s ease;
+
+              &:focus-within{
+                    border: 2px solid white;
+                  }
+
+              &:nth-child(1){
+                left: 70px;
+                &:focus-within ~ img{
+                    transform:translate(0px);
+                  }
+              }
+
+              &:nth-child(2){
+                left: 175px;
+                &:focus-within ~ img{
+                    transform:translate(-600px);
+                  }
+              }
+
+              &:nth-child(3){
+                left: 275px;
+                &:focus-within ~ img{
+                    transform:translate(-1200px);
+                  }
+              }
+
+              &:nth-child(4){
+                left: 375px;
+                &:focus-within ~ img{
+                    transform:translate(-1800px);
+                  }
+              }
+
+              &:nth-child(5){
+                left: 480px;
+                &:focus-within ~ img{
+                    transform:translate(-2400px);
+                  }
+              }
+          }
+      }
+
+      
+
+    </style>
+  </head>
+  <body>
+    <div class="carousel">
+      <div class="fotos">
+        <a href="#"></a>
+        <a href="#"></a>
+        <a href="#"></a>
+        <a href="#"></a>
+        <a href="#"></a>
+        <img src="http://picsum.photos/id/365/600/400" alt="">
+        <img src="http://picsum.photos/id/366/600/400" alt="">
+        <img src="http://picsum.photos/id/367/600/400" alt="">
+        <img src="http://picsum.photos/id/368/600/400" alt="">
+        <img src="http://picsum.photos/id/369/600/400" alt="">
+      </div>
+    </div>  
+  </body>
+</html>
